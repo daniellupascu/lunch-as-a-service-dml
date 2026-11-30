@@ -5,59 +5,63 @@ PRODID:adamgibbons/ics
 METHOD:PUBLISH
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:0UpC6PVP0U5J5J8cCaJbE
-SUMMARY:🍽️ Lunch: Pasta carbonara with bacon and parmesan
-DTSTAMP:20261123T162025Z
-DTSTART;VALUE=DATE:20261124
-DESCRIPTION:\n        🍗 Main: Pasta carbonara with bacon and parmesan\n\n  
-	      🍜 Deli: Korokryaki veggie with spring onions\, cress and hoisin sauc
-	e\n\n        🥬 Vegetarian: Mexican bean stew with coarse vegetables\n\n   
-	     Buon appetito! 😋\n\n\n\n        Brought to you by hungry DML 🤠\n     
-	   
+UID:LSUbdhawv0x6nnO8LZJpo
+SUMMARY:🍽️ Lunch: Jamaican jerk with chicken and pineapple and brown rice
+DTSTAMP:20261130T171729Z
+DTSTART;VALUE=DATE:20261203
+DESCRIPTION:\n        🍗 Main: Jamaican jerk with chicken and pineapple and 
+	brown rice\n\n        🍜 Deli: Open-faced Open Faced Sandwiches buffet with
+	 various dishes\n\n        🥬 Vegetarian: Tartlet with vegetable filling\n\
+	n        Buon appetito! 😋\n\n\n\n        Brought to you by hungry DML 🤠\n 
+	       
 LOCATION:Canteen
 END:VEVENT
 BEGIN:VEVENT
-UID:_AnZqJ7gSg8-LbdzHBHHa
-SUMMARY:🍽️ Lunch: Chicken in curry with rice
-DTSTAMP:20261123T162025Z
-DTSTART;VALUE=DATE:20261125
-DESCRIPTION:\n        🍗 Main: Chicken in curry with rice\n\n        🍜 Deli:
-	 Tortilla with chicken and marinated cabbage\n\n        🥬 Vegetarian: Mush
-	room soup with celery bacon\n\n        Buon appetito! 😋\n\n\n\n        Bro
-	ught to you by hungry DML 🤠\n        
+UID:TfErR3-KswSz4RM9Veoiv
+SUMMARY:🍽️ Lunch: Greek meatballs with pork\, foccacia\, tzatziki and Greek 
+	salad
+DTSTAMP:20261130T171729Z
+DTSTART;VALUE=DATE:20261204
+DESCRIPTION:\n        🍗 Main: Greek meatballs with pork\, foccacia\, tzatzi
+	ki and Greek salad\n\n        🍜 Deli: crispy chicken burger with coleslaw\
+	n\n        🥬 Vegetarian: Vegetarian Pizza with Potato and Baked Onions\n\n
+	        Buon appetito! 😋\n\n\n\n        Brought to you by hungry DML 🤠\n  
+	      
 LOCATION:Canteen
 END:VEVENT
 BEGIN:VEVENT
-UID:bEEG_QCsMjd3diQ2H3C5U
-SUMMARY:🍽️ Lunch: Thank you
-DTSTAMP:20261123T162025Z
-DTSTART;VALUE=DATE:20261126
-DESCRIPTION:\n        🍗 Main: Thank you\n\n        🍜 Deli: Thank you\n\n   
-	     🥬 Vegetarian: Thank you\n\n        Buon appetito! 😋\n\n\n\n        Br
-	ought to you by hungry DML 🤠\n        
+UID:gjCDAkhb0JzKvjEqmVgUB
+SUMMARY:🍽️ Lunch: Tajin Turkey with couscous
+DTSTAMP:20261130T171729Z
+DTSTART;VALUE=DATE:20261202
+DESCRIPTION:\n        🍗 Main: Tajin Turkey with couscous\n\n        🍜 Deli:
+	 Pan Baked Ala Nicoise\n\n        🥬 Vegetarian: Miso soup with noodles and
+	 edemame beans\n\n        Buon appetito! 😋\n\n\n\n        Brought to you b
+	y hungry DML 🤠\n        
 LOCATION:Canteen
 END:VEVENT
 BEGIN:VEVENT
-UID:43eT4Gf5PgbYdKEfRI6rV
-SUMMARY:🍽️ Lunch: Wok with beef and noodles
-DTSTAMP:20261123T162025Z
-DTSTART;VALUE=DATE:20261127
-DESCRIPTION:\n        🍗 Main: Wok with beef and noodles\n\n        🍜 Deli: 
-	Club Open Faced Sandwiches with chicken and bacon with curry dressing\n\n 
-	       🥬 Vegetarian: Gnocchi with basil pesto\n\n        Buon appetito! 😋\
-	n\n\n\n        Brought to you by hungry DML 🤠\n        
+UID:rbE9Hm5svdb9mLn6rk7N7
+SUMMARY:🍽️ Lunch: Minced meat with soft onions and potatoes
+DTSTAMP:20261130T171729Z
+DTSTART;VALUE=DATE:20261201
+DESCRIPTION:\n        🍗 Main: Minced meat with soft onions and potatoes\n\n
+	        🍜 Deli: Poke bowl with chicken\, edemam\, carrots and cabbage\n\n 
+	       🥬 Vegetarian: Red Curry Tofu and Broccoli\n\n        Buon appetito!
+	 😋\n\n\n\n        Brought to you by hungry DML 🤠\n        
 LOCATION:Canteen
 END:VEVENT
 BEGIN:VEVENT
-UID:lCY3vgChSfOzvmUU1UaWa
-SUMMARY:🍽️ Lunch: Million steak with chicken and mashed potatoes
-DTSTAMP:20261123T162025Z
-DTSTART;VALUE=DATE:20261123
-DESCRIPTION:\n        🍗 Main: Million steak with chicken and mashed potatoe
-	s\n\n        🍜 Deli: Open Faced Sandwiches with various cold dishes and po
-	tatoes with various side dishes\n\n        🥬 Vegetarian: Veggi Korma with 
-	cauliflower and rice\n\n        Buon appetito! 😋\n\n\n\n        Brought to
-	 you by hungry DML 🤠\n        
+UID:2QKWI8_OLaeP0K2DQKHu4
+SUMMARY:🍽️ Lunch: Thai Red Curry with Chicken served with Basmati Rice and C
+	oriander
+DTSTAMP:20261130T171729Z
+DTSTART;VALUE=DATE:20261130
+DESCRIPTION:\n        🍗 Main: Thai Red Curry with Chicken served with Basma
+	ti Rice and Coriander\n\n        🍜 Deli: Crispy Chicken with lemon dressin
+	g\n\n        🥬 Vegetarian: Pumpkin soup with roasted pumpkin seeds and cho
+	pped parsley\n\n        Buon appetito! 😋\n\n\n\n        Brought to you by 
+	hungry DML 🤠\n        
 LOCATION:Canteen
 END:VEVENT
 END:VCALENDAR
